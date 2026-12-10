@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="FeriKO // ECHOLITH">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090D" />
+      <stop offset="55%" stop-color="#0E0E17" />
+      <stop offset="100%" stop-color="#09090D" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.5" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="55%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="60%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <radialGradient id="violetGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="85%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="neoGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="248" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="246" rx="17" fill="url(#neoGrid)" />
+  <rect x="2" y="2" width="896" height="246" rx="17" fill="url(#violetGlow)" />
+  <rect x="2" y="2" width="896" height="246" rx="17" fill="url(#cyanGlow)" />
+
+  
+  <line x1="36" y1="24" x2="864" y2="24" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+  <text x="42" y="18" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">SYSTEM // NEO-NOIR AUDIO LAB</text>
+  <text x="858" y="18" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">144HZ · DSP · OLED</text>
+
+  
+  <g transform="translate(42, 66)">
+    <rect x="0" y="0" width="112" height="112" rx="22" fill="#0D0D14" stroke="url(#borderGrad)" stroke-width="1.5" />
+    <rect x="8" y="8" width="96" height="96" rx="16" fill="#12121D" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" />
+    
+    <rect x="26" y="24" width="13" height="64" rx="4" fill="url(#logoGrad)" />
+    <rect x="44" y="24" width="42" height="11" rx="4" fill="url(#logoGrad)" />
+    <rect x="44" y="42" width="30" height="11" rx="4" fill="#22D3EE" filter="url(#softGlow)" />
+    <rect x="44" y="60" width="36" height="11" rx="4" fill="#8B5CF6" filter="url(#softGlow)" />
+    <rect x="44" y="77" width="42" height="11" rx="4" fill="url(#logoGrad)" />
+  </g>
+
+  
+  <text x="182" y="82" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">◈ INDIE FULL-STACK DEV · CREATOR OF</text>
+
+  <text x="180" y="126" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    <tspan fill="#F8FAFC">FeriKO</tspan>
+    <tspan fill="#8B5CF6" font-weight="400"> // </tspan>
+    <tspan fill="url(#titleGrad)">ECHOLITH</tspan>
+  </text>
+
+  <text x="182" y="154" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13.8">
+    Ad-free Neo-Noir music platform · Real-time DSP · 144Hz visuals
+  </text>
+
+  
+  <g>
+    <rect x="182" y="174" width="234" height="28" rx="14" fill="#12121D" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1" />
+    <circle cx="198" cy="188" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="210" y="192" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">WEB · WIN · ANDROID · IOS</text>
+
+    <rect x="426" y="174" width="142" height="28" rx="14" fill="#12121D" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1" />
+    <text x="497" y="192" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">ZERO ADS FOREVER</text>
+  </g>
+
+  
+  <g>
+    <rect x="652" y="198" width="210" height="2" rx="1" fill="url(#borderGrad)" opacity="0.7" />
+
+    <rect x="664" y="174" width="8" height="22" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="22;56;28;44;22" dur="1.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="174;140;168;152;174" dur="1.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="678" y="162" width="8" height="34" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="34;78;38;64;34" dur="1.3s" repeatCount="indefinite" />
+      <animate attributeName="y" values="162;118;158;132;162" dur="1.3s" repeatCount="indefinite" />
+    </rect>
+    <rect x="692" y="148" width="8" height="48" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="48;96;32;82;48" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="148;100;164;114;148" dur="1.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="706" y="168" width="8" height="28" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="28;72;92;42;28" dur="1.4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="168;124;104;154;168" dur="1.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="720" y="132" width="8" height="64" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="64;108;46;88;64" dur="1.7s" repeatCount="indefinite" />
+      <animate attributeName="y" values="132;88;150;108;132" dur="1.7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="734" y="154" width="8" height="42" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="42;84;104;52;42" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="154;112;92;144;154" dur="1.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="748" y="120" width="8" height="76" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="76;40;112;58;76" dur="1.9s" repeatCount="indefinite" />
+      <animate attributeName="y" values="120;156;84;138;120" dur="1.9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="762" y="142" width="8" height="54" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="54;102;44;90;54" dur="1.35s" repeatCount="indefinite" />
+      <animate attributeName="y" values="142;94;152;106;142" dur="1.35s" repeatCount="indefinite" />
+    </rect>
+    <rect x="776" y="160" width="8" height="36" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="36;86;50;98;36" dur="1.65s" repeatCount="indefinite" />
+      <animate attributeName="y" values="160;110;146;98;160" dur="1.65s" repeatCount="indefinite" />
+    </rect>
+    <rect x="790" y="134" width="8" height="62" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="62;34;88;48;62" dur="1.45s" repeatCount="indefinite" />
+      <animate attributeName="y" values="134;162;108;148;134" dur="1.45s" repeatCount="indefinite" />
+    </rect>
+    <rect x="804" y="152" width="8" height="44" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="44;92;36;74;44" dur="1.75s" repeatCount="indefinite" />
+      <animate attributeName="y" values="152;104;160;122;152" dur="1.75s" repeatCount="indefinite" />
+    </rect>
+    <rect x="818" y="166" width="8" height="30" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="30;70;42;60;30" dur="1.25s" repeatCount="indefinite" />
+      <animate attributeName="y" values="166;126;154;136;166" dur="1.25s" repeatCount="indefinite" />
+    </rect>
+    <rect x="832" y="172" width="8" height="24" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="24;54;30;46;24" dur="1.55s" repeatCount="indefinite" />
+      <animate attributeName="y" values="172;142;166;150;172" dur="1.55s" repeatCount="indefinite" />
+    </rect>
+    <rect x="846" y="178" width="8" height="18" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="18;42;22;36;18" dur="1.85s" repeatCount="indefinite" />
+      <animate attributeName="y" values="178;154;174;160;178" dur="1.85s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <text x="42" y="232" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">ECHOLITH.WEB.APP</text>
+  <text x="858" y="232" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">BUILT FOR LISTENERS</text>
+</svg>
