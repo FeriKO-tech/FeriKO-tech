@@ -18,26 +18,26 @@
 
 ### `◈ FEATURED FLAGSHIP // ECHOLITH`
 
-> **ECHOLITH** is a free, ad-free cross-platform music player and real-time **Audio Lab** built with a Neo-Noir aesthetic. Designed for listeners who want studio-grade DSP, 144Hz visuals, OLED lockscreen modes, and social listening without paywalls or subscriptions.
+> **ECHOLITH** is a free, ad-free cross-platform music player and real-time **Audio Lab** built with a Neo-Noir aesthetic. Designed for listeners who want studio-grade DSP, adaptive visuals, OLED lockscreen modes, and social listening without paywalls or subscriptions, engineered to survive on a $0 budget and a 1 GB RAM / 1/8 OCPU VPS.
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h4><code>01 // AUDIO ENGINE &amp; DSP</code></h4>
       <ul>
-        <li>Dual-Deck engine with Gapless playback &amp; Crossfade (0-8s)</li>
-        <li>10-band EQ, Auto-EQ, live Slowed + Reverb, 8D Spatial &amp; Bass Boost</li>
-        <li>One-click shareable <strong>DSP Preset Deep-Links</strong> &amp; WAV export</li>
-        <li>Offline Vault &amp; lossless Local Drop playback</li>
+        <li>Dual-deck Web Audio engine with gapless playback &amp; crossfade (0-8s)</li>
+        <li>10-band EQ, Auto-EQ, live Slowed + Reverb, 8D spatial &amp; bass boost</li>
+        <li>One-click shareable <strong>DSP preset deep-links</strong> &amp; WAV export</li>
+        <li>Offline Vault &amp; lossless local file playback (FLAC, MP3, WAV)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4><code>02 // VISUALS &amp; OLED EDGE</code></h4>
       <ul>
-        <li><strong>144Hz Theater Mode</strong> (Wave, Bars, Mesh &amp; 3D WebGL)</li>
+        <li><strong>Theater Mode</strong> (Wave, Bars, Mesh &amp; 3D WebGL, target frame rates depend on display &amp; GPU)</li>
         <li>Synced music videos + live karaoke lyrics with instant translation</li>
         <li>Pure <code>#000000</code> mobile <strong>OLED Edge Mode</strong> (Aurora, Bars, Wave)</li>
-        <li>Native Android lockscreen edge overlay &amp; anti-burn-in shift</li>
+        <li>Android lockscreen edge overlay &amp; anti-burn-in shift</li>
       </ul>
     </td>
   </tr>
@@ -47,14 +47,14 @@
       <ul>
         <li>Real-time <strong>Live Jam</strong> listening rooms &amp; collaborative playlists</li>
         <li>Mutual friend codes (<code>MNL-XXXXXX</code>) &amp; cross-device remote control</li>
-        <li><strong>Theme Studio</strong> with Adaptive Cover Sync &amp; live Glass Blur</li>
+        <li><strong>Theme Studio</strong> with adaptive cover sync &amp; live glass blur</li>
         <li>Shareable PNG quote cards &amp; playlist import</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4><code>04 // DISCORD ECOSYSTEM</code></h4>
       <ul>
-        <li>Native Windows <strong>Discord Rich Presence</strong> (custom IPC bridge)</li>
+        <li>Windows <strong>Discord Rich Presence</strong> (custom IPC bridge)</li>
         <li>Zero-dependency Node.js 22 Discord bot (<code>&lt; 60 MB</code> RAM)</li>
         <li>Interactive <code>/vibe</code>, <code>/preset</code>, <code>/card</code> &amp; <code>/status</code> commands</li>
         <li>Live Discord online presence synced directly to <code>/about</code></li>
@@ -65,12 +65,22 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### `◈ PLATFORMS & RELEASES`
+### `◈ ENGINEERING &amp; OPS`
+
+- **Modular cores:** acyclic decomposition of the audio engine, store slices, and stream resolver layers.
+- **Persistence &amp; backups:** `SQLite WAL` with migrations, legacy JSON import, and `VACUUM INTO` backups.
+- **Observability &amp; shutdown:** NDJSON logging with secret redaction, `X-Request-Id`, ring-buffer metrics, and graceful `SIGTERM` handling.
+- **Quality gate:** Vitest with coverage, bundle budget checks, Playwright E2E against `out/`, plus ADRs and a 5-incident runbook.
+- **Honest trade-offs:** single-node 1 GB RAM / 1/8 OCPU ceiling, reliance on upstream media sources, and ongoing hardening of Firestore rules (`jamRooms` / `collabPlaylists`) and large UI views.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `◈ PLATFORMS &amp; RELEASES`
 
 | Platform | Build | Highlights |
 | :--- | :--- | :--- |
 | ![Web](https://img.shields.io/badge/WEB_%26_PWA-09090D?style=flat-square&logo=googlechrome&logoColor=8B5CF6) | **[echolith.web.app](https://echolith.web.app)** | Instant launch, offline app-shell caching, iOS background direct playback |
-| ![Windows](https://img.shields.io/badge/WINDOWS-09090D?style=flat-square&logo=windows&logoColor=22D3EE) | **Electron (`.exe`)** | 144Hz visuals, floating mini-player, system tray, global hotkeys, Discord RPC, 1-click updater |
+| ![Windows](https://img.shields.io/badge/WINDOWS-09090D?style=flat-square&logo=windows&logoColor=22D3EE) | **Electron (`.exe`)** | Smooth visuals, floating mini-player, system tray, global hotkeys, Discord RPC, 1-click updater |
 | ![Android](https://img.shields.io/badge/ANDROID-09090D?style=flat-square&logo=android&logoColor=10B981) | **Capacitor (`.apk`)** | Foreground audio service, lockscreen OLED Edge Mode, Offline Vault, in-app APK updater |
 | ![iOS](https://img.shields.io/badge/iOS-09090D?style=flat-square&logo=apple&logoColor=FFFFFF) | **PWA / Unsigned `.ipa`** | Full-screen Safari PWA or native `.ipa` for AltStore / SideStore / TrollStore |
 
